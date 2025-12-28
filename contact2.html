@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PixelJunkies Contact</title>
+    <link rel="stylesheet" href="css/style2.css">
+    <link rel="shortcut icon" href="css/afbeeldingen/retro-nova.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Turret+Road:wght@200;300;400;500;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <img src="css/afbeeldingen/retro-nova.png" alt="RetroNova logo" title="RetroNova Logo &copy;">
+        <nav>
+            <ul>
+                <li><a href="index2.html">HOME</a></li>
+                <li><a href="webshop2.html">WEBSHOP</a></li>
+                <li><a class="active" href="contact2.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <aside>
+        <h2 class="colors">In The Spotlight</h2><br>
+
+        <ul class="spotlight">
+            <li><a href="webshop2.html">Zelda - Link's Awakening</a> </li>
+            <li><a href="webshop2.html#metroid" class="btn">Metroid 2</a> </li>
+            <li><a href="webshop2.html#nesaction" class="btn">Nes Action Set</a> </li>
+            <li><a href="webshop2.html#famicom" class="btn">FamiCom</a> </li>
+            <li><a href="webshop2.html#neszapper" class="btn">Nes Zapper</a> </li>
+            <li><a href="webshop2.html#nescontroller" class="btn">Nes Controllers</a> </li>
+            <li><a href="webshop2.html#batmannes" class="btn">Batman nes</a> </li>
+        </ul>
+
+        <h2 class="colors">Kies uw categorie</h2>
+        <ul class="spotlight">
+            <li><a href="webshop2.html">GAME BOY GAMES</a></li>
+            <li><a href="webshop2.html#nesgames" class="btn">NES GAMES</a></li>
+            <li><a href="webshop2.html#nesaction" class="btn">CONSOLES</a></li>
+            <li><a href="webshop2.html#famicom" class="btn">CONTROLLERS</a></li>
+            <li><a href="webshop2.html#neszapper" class="btn">ACCESSOIRES & TOEBEHOREN</a></li>
+            <li><a href="webshop2.html#kabels" class="btn">KABELS & HARDWARE</a></li>
+        </ul>
+
+        <h2 class="colors">Follow us on</h2>
+        <h3>Instagram</h3>
+        <img class="instagram" src="css/afbeeldingen/instagram.png" alt="Logo instagram">
+
+        <h3>Facebook</h3>
+        <img class="facebook" src="css/afbeeldingen/facebook-logo.png" alt="Logo facebook">
+
+    </aside>
+
+
+
+    <main>
+        <h1>Contacteer ons</h1>
+
+        <form action="https://jkorpela.fi/cgi-bin/echo.cgi" method="post">
+
+
+            <fieldset>
+                <legend>Persoonlijke gegevens</legend>
+
+                <label for="voornaam">Voornaam:</label>
+                <input type="text" id="voornaam" name="voornaam" placeholder="Voornaam">
+
+                <label for="familienaam">Familienaam:</label>
+                <input type="text" id="familienaam" name="familienaam" placeholder="Familienaam"><br>
+
+                <label for="straat">Straat + huisnummer:</label>
+                <input type="text" id="straat" name="straat" placeholder="Straatnaam en huisnr">
+
+                <label for="city">Woonplaats:</label>
+                <input type="text" id="city" name="Stad" placeholder="Stad">
+
+                <label for="telefoon">Telefoonnummer:</label>
+                <input type="tel" id="telefoon" name="telefoon" placeholder="Telefoonnummer"><br>
+
+                <label for="email">E-mailadres:</label>
+                <input type="email" id="email" name="email" required placeholder="E-mailadres">
+            </fieldset>
+
+
+
+            <fieldset>
+                <legend>Reden van contact</legend>
+
+                <label for="reden">Kies een reden:</label>
+                <select id="reden" name="reden">
+                    <option value="info">Algemene informatie</option>
+                    <option value="bestelling">Vraag over bestelling</option>
+                    <option value="support">Technische ondersteuning</option>
+                    <option value="klacht">Klacht</option>
+                    <option value="Verzending/Levering">Verzending / Levering</option>
+                </select>
+            </fieldset>
+
+
+
+            <fieldset>
+                <legend>Aanspreking</legend>
+
+                <label>
+                    <input type="radio" name="Aanspreking" value="Mr" required>
+                    Dhr
+                </label>
+
+                <label>
+                    <input type="radio" name="Aanspreking" value="Mevr">
+                    Mvr
+                </label>
+
+                <label>
+                    <input type="radio" name="Aanspreking" value="X">
+                    X
+                </label>
+            </fieldset>
+
+
+
+            <fieldset>
+                <legend>Stel uw vraag</legend>
+                <label for="vraag">Uw vraag:</label><br>
+                <textarea id="vraag" name="vraag" rows="5" placeholder="Stel hier uw vraag" required></textarea>
+            </fieldset>
+
+
+
+            <button type="submit">Verzenden</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+
+    </main>
+
+
+    <footer>
+        <p>Disclaimer:Dit is een viruele oefenfirma. Informatie, transacties en goederen op deze website zijn fictief en
+            hebben louter educatieve doeleinden.</p>
+        <p>&copy; Thierry Lefever - WFB@Home - Howest</p>
+    </footer>
+    <div id="chat-icon"><img src="css/afbeeldingen/chat.png" alt="chat-icoon"></div>
+</body>
+
+</html>
